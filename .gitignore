@@ -1,0 +1,30 @@
+# === Unity essentials ===
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.suo
+*.unityproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+# Rider / VSCode caches
+.idea/
+.vscode/
+# OS junk
+.DS_Store
+Thumbs.db
+# Crash / profiler
+*.stacktrace
+*.dmp
+*.mem
