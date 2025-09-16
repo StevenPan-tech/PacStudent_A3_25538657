@@ -7,6 +7,7 @@
 [Ll]ogs/
 [Mm]emoryCaptures/
 UserSettings/
+# IDE / project files
 *.csproj
 *.sln
 *.user
@@ -18,7 +19,7 @@ UserSettings/
 *.mdb
 *.opendb
 *.VC.db
-# Rider / VSCode caches
+# Rider / VSCode
 .idea/
 .vscode/
 # OS junk
